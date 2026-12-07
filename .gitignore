@@ -1,0 +1,6 @@
+/esp32-c3-supermini/.embuild/espressif
+/esp32-c3-supermini/Cargo.lock
+/esp32-c3-supermini/__pycache__
+/esp32-c3-supermini/target
+/project_1/project_1.cache
+/project_1/project_1.runs
