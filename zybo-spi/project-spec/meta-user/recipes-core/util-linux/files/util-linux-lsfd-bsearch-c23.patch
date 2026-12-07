@@ -1,0 +1,22 @@
+From 711bda1441561bfd2eb6d45fe0bc789535c1f1a8 Mon Sep 17 00:00:00 2001
+From: Cristian Rodríguez <cristian@rodriguez.im>
+Subject: [PATCH] lsfd: fix bsearch macro usage with glibc C23
+
+Parenthesize the key expression so the comma in the compound literal
+does not separate preprocessor arguments. The source path is adapted
+to util-linux 2.40.4.
+
+Upstream-Status: Backport [https://github.com/util-linux/util-linux/commit/711bda1441561bfd2eb6d45fe0bc789535c1f1a8]
+
+diff --git a/misc-utils/lsfd.c b/misc-utils/lsfd.c
+--- a/misc-utils/lsfd.c
++++ b/misc-utils/lsfd.c
+@@ -1569,7 +1569,7 @@ static void mark_poll_fds_as_multiplexed(char *buf,
+ 		struct file *file = list_entry(f, struct file, files);
+ 		if (is_opened_file(file) && !file->multiplexed) {
+ 			int fd = file->association;
+-			if (bsearch(&(struct pollfd){.fd = fd,}, local.iov_base,
++			if (bsearch((&(struct pollfd){.fd = fd,}), local.iov_base,
+ 				    nfds, sizeof(struct pollfd), pollfdcmp))
+ 				file->multiplexed = 1;
+ 		}

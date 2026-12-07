@@ -1,0 +1,19 @@
+From: Neal Frager <neal.frager@amd.com>
+Subject: [PATCH] lms-hash-sigs/hss_param.c: add stdio.h include
+
+Include the declaration of printf for compilers that reject implicit
+function declarations.
+
+Upstream-Status: Submitted [https://lists.busybox.net/pipermail/buildroot/2025-December/791513.html]
+
+diff --git a/lms-hash-sigs/hss_param.c b/lms-hash-sigs/hss_param.c
+--- a/lms-hash-sigs/hss_param.c
++++ b/lms-hash-sigs/hss_param.c
+@@ -4,6 +4,7 @@
+ #include "endian.h"
+ #include "hss_zeroize.h"
+ #include "lm_common.h"
++#include <stdio.h>
+ 
+ static struct map_structure {
+     param_set_t public;

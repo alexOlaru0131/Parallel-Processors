@@ -1,0 +1,67 @@
+PetaLinux 2025.2 — Zybo SPI
+
+1. Build normal dupa ce ai modificat surse sau configurari in proiect
+---------------------------------------------------------------------
+cd /home/alexolaru131/petalinux-projects/zybo-spi
+source /home/alexolaru131/opt/petalinux/2025.2/settings.sh
+petalinux-build
+
+Build-ul foloseste paralelismul configurat implicit in proiect (16 joburi).
+Imaginile rezultate sunt in images/linux/.
+
+2. Dupa modificari in Vivado si exportarea unui XSA nou
+-------------------------------------------------------
+In Vivado, regenereaza bitstream-ul si exporta hardware-ul ca XSA, cu
+bitstream inclus. Apoi, din terminal:
+
+cd /home/alexolaru131/petalinux-projects/zybo-spi
+source /home/alexolaru131/opt/petalinux/2025.2/settings.sh
+petalinux-config --get-hw-description "/home/alexolaru131/project_1/zybo_spi.xsa" --silentconfig
+# Sincronizeaza explicit bitstream-ul din XSA; images/linux/system.bit poate
+# ramane vechi dupa importul hardware.
+xsa_bit=$(unzip -Z1 "/home/alexolaru131/project_1/zybo_spi.xsa" | awk '/\.bit$/ {print; exit}')
+test -n "$xsa_bit"
+unzip -p "/home/alexolaru131/project_1/zybo_spi.xsa" "$xsa_bit" > images/linux/system.bit.new
+mv images/linux/system.bit.new images/linux/system.bit
+petalinux-build
+
+Daca XSA-ul a fost salvat in alta locatie, inlocuieste calea de mai sus cu
+calea absoluta catre fisierul XSA exportat. Foloseste Vivado 2025.2 pentru
+compatibilitate cu acest proiect PetaLinux 2025.2.
+
+3. Genereaza BOOT.BIN pentru cardul SD
+--------------------------------------
+Ruleaza dupa build, mai ales dupa schimbari in Vivado. Dupa importul XSA,
+verifica faptul ca images/linux/system.bit a fost extras din XSA-ul nou.
+Comanda include FSBL, bitstream-ul system.bit, U-Boot si device tree in BOOT.BIN:
+
+cd /home/alexolaru131/petalinux-projects/zybo-spi
+source /home/alexolaru131/opt/petalinux/2025.2/settings.sh
+petalinux-package --force boot --u-boot --fpga images/linux/system.bit
+
+BOOT.BIN va fi creat in images/linux/. Dupa ce montezi partitia FAT32 a
+cardului SD, copiaza pe ea BOOT.BIN, image.ub, boot.scr si system.dtb. Pentru
+configuratia curenta cu INITRD nu trebuie sa copiezi separat rootfs pe o
+partitie ext4. Verifica intai numele partitiei SD cu lsblk -f, apoi foloseste:
+
+lsblk -f
+SD_PART=/dev/mmcblk0p1    # inlocuieste daca lsblk arata alta partitie SD
+udisksctl mount -b "$SD_PART"
+SD_MNT=$(findmnt -rn -S "$SD_PART" -o TARGET)
+for f in BOOT.BIN image.ub boot.scr system.dtb; do
+    cp -v "images/linux/$f" "$SD_MNT/$f"
+done
+sync
+for f in BOOT.BIN image.ub boot.scr system.dtb; do
+    cmp "images/linux/$f" "$SD_MNT/$f"
+done
+udisksctl unmount -b "$SD_PART"
+
+4. Optional: configurarea imaginii RootFS
+-----------------------------------------
+cd /home/alexolaru131/petalinux-projects/zybo-spi
+source /home/alexolaru131/opt/petalinux/2025.2/settings.sh
+petalinux-config -c rootfs
+petalinux-build 2>&1 | tee build-output.log
+grep -nE 'error:|^ERROR:' build-output.log
+

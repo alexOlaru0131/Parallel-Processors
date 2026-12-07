@@ -1,0 +1,13 @@
+[package]
+name = "esp32-c3-supermini"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+esp-idf-sys = { version = "0.38.1", features = ["binstart"] }
+
+[build-dependencies]
+embuild = "0.33.5"
+
+[package.metadata.esp-idf-sys]
+esp_idf_version = "v5.5.5"

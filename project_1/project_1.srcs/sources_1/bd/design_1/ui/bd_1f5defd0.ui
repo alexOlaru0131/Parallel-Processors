@@ -1,0 +1,141 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Addressing View_Layers":"/processing_system7_0_FCLK_RESET0_N:false|/rst_ps7_0_125M_peripheral_aresetn:false|/processing_system7_0_FCLK_CLK0:false|",
+   "Addressing View_ScaleFactor":"1.0",
+   "Addressing View_TopLeft":"-146,-228",
+   "Clocking and Reset View_Layers":"/processing_system7_0_FCLK_CLK0:true|/processing_system7_0_FCLK_RESET0_N:true|/rst_ps7_0_125M_peripheral_aresetn:true|",
+   "Clocking and Reset View_ScaleFactor":"0.633588",
+   "Clocking and Reset View_TopLeft":"-200,0",
+   "Color Coded_Layers":"/processing_system7_0_FCLK_RESET0_N:true|/rst_ps7_0_125M_peripheral_aresetn:true|/processing_system7_0_FCLK_CLK0:true|",
+   "Color Coded_ScaleFactor":"0.503259",
+   "Color Coded_TopLeft":"-282,-89",
+   "Default View_ScaleFactor":"0.290107",
+   "Default View_TopLeft":"-186,-259",
+   "Display-IntfAXI3":"true",
+   "Display-IntfAXI4Lite":"true",
+   "Display-IntfAXIStream":"true",
+   "Display-IntfOthers":"true",
+   "Display-IntfTypeAXIMM":"true",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeOthers":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Grouping and No Loops_ScaleFactor":"0.49983",
+   "Grouping and No Loops_TopLeft":"-186,-120",
+   "Interrupt and AXI-4 Lite_Layers":"/processing_system7_0_FCLK_CLK0:false|/processing_system7_0_FCLK_RESET0_N:false|/rst_ps7_0_125M_peripheral_aresetn:false|",
+   "Interrupt and AXI-4 Lite_ScaleFactor":"1.0",
+   "Interrupt and AXI-4 Lite_TopLeft":"-103,-118",
+   "No Loops_ScaleFactor":"0.506736",
+   "No Loops_TopLeft":"-186,-45",
+   "Reduced Jogs_ScaleFactor":"0.486567",
+   "Reduced Jogs_TopLeft":"-187,-88",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 11 -x 3860 -y 920 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 11 -x 3860 -y 950 -defaultsOSRD
+preplace port port-id_miso_0 -pg 1 -lvl 0 -x 0 -y 190 -defaultsOSRD
+preplace port port-id_sclk_0 -pg 1 -lvl 11 -x 3860 -y 40 -defaultsOSRD
+preplace port port-id_mosi_0 -pg 1 -lvl 11 -x 3860 -y 70 -defaultsOSRD
+preplace port port-id_miso_1 -pg 1 -lvl 0 -x 0 -y 430 -defaultsOSRD
+preplace port port-id_sclk_1 -pg 1 -lvl 11 -x 3860 -y 320 -defaultsOSRD
+preplace port port-id_mosi_1 -pg 1 -lvl 11 -x 3860 -y 350 -defaultsOSRD
+preplace port port-id_sclk_2 -pg 1 -lvl 11 -x 3860 -y 710 -defaultsOSRD
+preplace port port-id_mosi_2 -pg 1 -lvl 11 -x 3860 -y 520 -defaultsOSRD
+preplace port port-id_miso_2 -pg 1 -lvl 0 -x 0 -y 1050 -defaultsOSRD
+preplace port port-id_cs_2 -pg 1 -lvl 11 -x 3860 -y 550 -defaultsOSRD
+preplace port port-id_cs_1 -pg 1 -lvl 11 -x 3860 -y 490 -defaultsOSRD
+preplace port port-id_cs_0 -pg 1 -lvl 11 -x 3860 -y 290 -defaultsOSRD
+preplace portBus rgb_led_0 -pg 1 -lvl 11 -x 3860 -y 1170 -defaultsOSRD
+preplace portBus task_led_0 -pg 1 -lvl 11 -x 3860 -y 850 -defaultsOSRD
+preplace portBus worker_ready_0 -pg 1 -lvl 0 -x 0 -y 840 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 10 -x 3610 -y 970 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 8 -x 2810 -y 980 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 7 -x 2400 -y 980 -defaultsOSRD
+preplace inst rst_ps7_0_125M -pg 1 -lvl 1 -x 200 -y 950 -defaultsOSRD
+preplace inst rgb_0 -pg 1 -lvl 10 -x 3610 -y 1170 -defaultsOSRD
+preplace inst scheduler_0 -pg 1 -lvl 3 -x 910 -y 880 -defaultsOSRD
+preplace inst task_router_0 -pg 1 -lvl 4 -x 1320 -y 860 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 8 -x 2810 -y 700 -defaultsOSRD
+preplace inst spi_master_0 -pg 1 -lvl 2 -x 570 -y 130 -defaultsOSRD
+preplace inst spi_master_1 -pg 1 -lvl 2 -x 570 -y 370 -defaultsOSRD
+preplace inst spi_master_2 -pg 1 -lvl 5 -x 1710 -y 650 -defaultsOSRD
+preplace inst xlslice_0 -pg 1 -lvl 1 -x 200 -y 130 -defaultsOSRD
+preplace inst xlslice_1 -pg 1 -lvl 1 -x 200 -y 370 -defaultsOSRD
+preplace inst xlslice_2 -pg 1 -lvl 4 -x 1320 -y 650 -defaultsOSRD
+preplace inst axis_data_fifo_0 -pg 1 -lvl 6 -x 2060 -y 190 -defaultsOSRD
+preplace inst axis_switch_0 -pg 1 -lvl 7 -x 2400 -y 680 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 3 -x 910 -y 580 -defaultsOSRD
+preplace inst axis_data_fifo_1 -pg 1 -lvl 6 -x 2060 -y 450 -defaultsOSRD
+preplace inst axis_data_fifo_2 -pg 1 -lvl 6 -x 2060 -y 710 -defaultsOSRD
+preplace inst xlconcat_1 -pg 1 -lvl 9 -x 3240 -y 780 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 9 -x 3240 -y 950 -defaultsOSRD
+preplace netloc axi_dma_0_m_axis_mm2s_tdata 1 3 6 1140 720 1540J 860 NJ 860 NJ 860 NJ 860 3000
+preplace netloc axi_dma_0_m_axis_mm2s_tlast 1 1 8 430 490 710J 480 1120 710 1570 850 NJ 850 2240J 790 2590J 540 2990
+preplace netloc axi_dma_0_m_axis_mm2s_tvalid 1 3 6 1150 730 1520J 870 1850J 880 NJ 880 NJ 880 2990
+preplace netloc axi_dma_0_mm2s_introut 1 8 1 3020 770n
+preplace netloc axi_dma_0_s2mm_introut 1 8 1 3040 790n
+preplace netloc axis_data_fifo_0_s_axis_tready 1 1 5 440 10 NJ 10 NJ 10 NJ 10 1920
+preplace netloc axis_data_fifo_1_s_axis_tready 1 1 5 440 250 NJ 250 NJ 250 NJ 250 1870
+preplace netloc axis_data_fifo_2_s_axis_tready 1 4 2 1580 770 1900J
+preplace netloc miso_0_1 1 0 2 NJ 190 390J
+preplace netloc miso_1_1 1 0 2 NJ 430 410J
+preplace netloc miso_2_1 1 0 5 NJ 1050 NJ 1050 NJ 1050 NJ 1050 1560J
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 11 20 850 380 800 NJ 800 1110 980 1530 790 1910 830 2210 800 2620 1070 3090 1100 3390 1100 3830
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 11 20 1060 NJ 1060 NJ 1060 NJ 1060 NJ 1060 NJ 1060 NJ 1060 NJ 1060 3080J 860 3380J 1080 3820
+preplace netloc rgb_0_rgb_led 1 10 1 NJ 1170
+preplace netloc rst_ps7_0_125M_interconnect_aresetn 1 1 8 380 1080 NJ 1080 NJ 1080 NJ 1080 NJ 1080 NJ 1080 NJ 1080 3100J
+preplace netloc rst_ps7_0_125M_peripheral_aresetn 1 1 9 400 820 NJ 820 1100 990 1550 780 1890 840 2230 810 2630 1180 NJ 1180 NJ
+preplace netloc scheduler_0_worker_select 1 3 1 1080J 880n
+preplace netloc spi_master_0_mi_data 1 2 4 NJ 150 NJ 150 NJ 150 N
+preplace netloc spi_master_0_mi_last 1 2 4 NJ 190 NJ 190 NJ 190 1890
+preplace netloc spi_master_0_mi_valid 1 2 4 NJ 170 NJ 170 NJ 170 1870
+preplace netloc spi_master_0_mosi 1 2 9 740J 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ
+preplace netloc spi_master_0_ready 1 2 1 730 70n
+preplace netloc spi_master_0_sclk 1 2 9 700J 40 NJ 40 NJ 40 NJ 40 NJ 40 NJ 40 NJ 40 NJ 40 NJ
+preplace netloc spi_master_1_mi_data 1 2 4 NJ 390 NJ 390 NJ 390 1860
+preplace netloc spi_master_1_mi_last 1 2 4 NJ 430 NJ 430 NJ 430 N
+preplace netloc spi_master_1_mi_valid 1 2 4 NJ 410 NJ 410 NJ 410 1850
+preplace netloc spi_master_1_mosi 1 2 9 740J 330 NJ 330 NJ 330 NJ 330 NJ 330 NJ 330 NJ 330 NJ 330 3840J
+preplace netloc spi_master_1_ready 1 2 1 700 310n
+preplace netloc spi_master_1_sclk 1 2 9 710J 320 NJ 320 NJ 320 NJ 320 NJ 320 NJ 320 NJ 320 NJ 320 NJ
+preplace netloc spi_master_2_mi_data 1 5 1 N 670
+preplace netloc spi_master_2_mi_last 1 5 1 1880 690n
+preplace netloc spi_master_2_mi_valid 1 5 1 1870 690n
+preplace netloc spi_master_2_mosi 1 5 6 1870J 580 2210J 560 2570J 520 NJ 520 NJ 520 NJ
+preplace netloc spi_master_2_ready 1 2 4 740 660 1110J 590 1520J 530 1850
+preplace netloc spi_master_2_sclk 1 5 6 1860J 870 NJ 870 NJ 870 3030J 710 NJ 710 NJ
+preplace netloc task_router_0_data 1 1 4 420 500 NJ 500 NJ 500 1500
+preplace netloc task_router_0_task_led 1 4 7 NJ 900 NJ 900 NJ 900 NJ 900 3060J 850 NJ 850 NJ
+preplace netloc task_router_0_task_ready 1 4 5 1510J 880 1840J 890 NJ 890 NJ 890 3010
+preplace netloc task_router_0_worker_valid 1 0 5 20 670 NJ 670 NJ 670 1130 740 1490
+preplace netloc worker_ready_0_1 1 0 3 NJ 840 NJ 840 700J
+preplace netloc xlconcat_0_dout 1 3 1 1090 580n
+preplace netloc xlconcat_1_dout 1 9 1 3400 780n
+preplace netloc xlslice_0_Dout 1 1 1 NJ 130
+preplace netloc xlslice_1_Dout 1 1 1 NJ 370
+preplace netloc xlslice_2_Dout 1 4 1 NJ 650
+preplace netloc spi_master_1_cs 1 2 9 720J 490 NJ 490 NJ 490 1860J 570 2200J 550 2560J 510 NJ 510 NJ 510 3840J
+preplace netloc spi_master_0_cs 1 2 9 740J 240 NJ 240 NJ 240 1920J 310 NJ 310 NJ 310 NJ 310 NJ 310 3840J
+preplace netloc spi_master_2_cs 1 5 6 1880J 590 2220J 570 2580J 530 NJ 530 NJ 530 3840J
+preplace netloc axi_dma_0_M_AXI_MM2S 1 8 1 3070 600n
+preplace netloc axi_dma_0_M_AXI_S2MM 1 8 1 3050 620n
+preplace netloc axi_smc_M00_AXI 1 7 1 2610 960n
+preplace netloc axi_smc_M01_AXI 1 7 1 2600 650n
+preplace netloc axis_data_fifo_0_M_AXIS 1 6 1 2240 190n
+preplace netloc axis_data_fifo_1_M_AXIS 1 6 1 2230 450n
+preplace netloc axis_data_fifo_2_M_AXIS 1 6 1 2200 670n
+preplace netloc axis_switch_0_M00_AXIS 1 7 1 N 670
+preplace netloc processing_system7_0_DDR 1 10 1 NJ 920
+preplace netloc processing_system7_0_FIXED_IO 1 10 1 3840J 940n
+preplace netloc processing_system7_0_M_AXI_GP0 1 6 5 2240 1090 NJ 1090 NJ 1090 NJ 1090 3840
+preplace netloc smartconnect_0_M00_AXI 1 9 1 N 950
+levelinfo -pg 1 0 200 570 910 1320 1710 2060 2400 2810 3240 3610 3860
+pagesize -pg 1 -db -bbox -sgen -190 0 4010 1240
+"
+}
+{
+   "da_axi4_cnt":"4",
+   "da_board_cnt":"3",
+   "da_clkrst_cnt":"17",
+   "da_ps7_cnt":"2"
+}
