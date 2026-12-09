@@ -1,0 +1,10 @@
+pub const LED_GPIO: i32 = 0;
+pub const READY_GPIO: i32 = 21;
+pub const SCLK_GPIO: i32 = 4;
+pub const MISO_GPIO: i32 = 5;
+pub const MOSI_GPIO: i32 = 6;
+pub const CS_GPIO: i32 = 7;
+pub const FRAME_BYTES: usize = 100;
+pub const FRAME_BITS: usize = FRAME_BYTES * 8;
+pub const DMA_BYTES: usize = FRAME_BYTES + 4;
+pub const LED_ACTIVE_LEVEL: u32 = 1;
