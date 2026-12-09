@@ -4,3 +4,11 @@
 /esp32-c3-supermini/target
 /project_1/project_1.cache
 /project_1/project_1.runs
+/software/Cargo.lock
+/fpga/fpga.cache
+/fpga/fpga.hw
+/fpga/fpga.runs
+/fpga/fpga.sim/sim_1/behav/xsim
+/vivado.log
+/vivado.jou
+/zybo-spi/components/yocto.before-relocation.20261208-221836

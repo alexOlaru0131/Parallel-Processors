@@ -1,10 +1,10 @@
-2026-12-07 16:34:50,542 - [DEBUG] Using xsct from : /home/alexolaru131/opt/petalinux/2025.2/components/xsct/bin/xsct
-2026-12-07 16:34:50,542 - [INFO] Getting Platform info from HW file
-2026-12-07 16:34:50,542 - [DEBUG] Using the soc_family specified by user:zynq
-2026-12-07 16:34:50,543 - [INFO] Generating Kconfig for project
-2026-12-07 16:34:50,543 - [DEBUG] Generating System HW file
-2026-12-07 16:34:50,543 - [DEBUG] xsct -sdx -nodisp /home/alexolaru131/petalinux-projects/zybo-spi/components/yocto/layers/meta-xilinx/meta-xilinx-core/gen-machine-conf/gen-machine-scripts/hw-description.tcl plnx_gen_hwsysconf /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/hw-description/system.xsa
-2026-12-07 16:34:55,850 - [DEBUG] 
+2026-12-08 21:15:48,346 - [DEBUG] Using xsct from : /home/alexolaru131/opt/petalinux/2025.2/components/xsct/bin/xsct
+2026-12-08 21:15:48,346 - [INFO] Getting Platform info from HW file
+2026-12-08 21:15:48,346 - [DEBUG] Using the soc_family specified by user:zynq
+2026-12-08 21:15:48,347 - [INFO] Generating Kconfig for project
+2026-12-08 21:15:48,347 - [DEBUG] Generating System HW file
+2026-12-08 21:15:48,347 - [DEBUG] xsct -sdx -nodisp /home/alexolaru131/Parallel-Processors/zybo-spi/components/yocto/layers/meta-xilinx/meta-xilinx-core/gen-machine-conf/gen-machine-scripts/hw-description.tcl plnx_gen_hwsysconf /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/hw-description/system.xsa
+2026-12-08 21:15:53,396 - [DEBUG] 
 
 ****** Software Commandline Tool (XSCT) v2025.2.0
   **** SW Build 6298600 on Thu Nov 13 00:55:04 MST 2025
@@ -23,14 +23,14 @@ INFO: [Hsi 55-2053] elapsed time for repository (/home/alexolaru131/opt/petalinu
 WARNING: Failed in finding /home/alexolaru131/opt/petalinux/2025.2/components/xsct/data/system-device-tree-xlnx/device_tree/data/device_tree.tcl path.
 
 
-2026-12-07 16:34:55,890 - [DEBUG] Hardware Configuration:
-2026-12-07 16:34:55,890 - [DEBUG] MACHINE     = "None"
-2026-12-07 16:34:55,890 - [DEBUG] DEVICE_ID   = "7z010"
-2026-12-07 16:34:55,890 - [DEBUG] SOC_FAMILY  = "zynq"
-2026-12-07 16:34:55,890 - [DEBUG] SOC_VARIANT = ""
-2026-12-07 16:34:55,890 - [INFO] Silentconfig project
-2026-12-07 16:34:55,890 - [DEBUG] Running CMD: yes "" | env KCONFIG_CONFIG=/home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/config conf /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/configs/Kconfig
-2026-12-07 16:34:55,896 - [DEBUG] *
+2026-12-08 21:15:53,431 - [DEBUG] Hardware Configuration:
+2026-12-08 21:15:53,431 - [DEBUG] MACHINE     = "None"
+2026-12-08 21:15:53,431 - [DEBUG] DEVICE_ID   = "7z010"
+2026-12-08 21:15:53,431 - [DEBUG] SOC_FAMILY  = "zynq"
+2026-12-08 21:15:53,431 - [DEBUG] SOC_VARIANT = ""
+2026-12-08 21:15:53,431 - [INFO] Silentconfig project
+2026-12-08 21:15:53,431 - [DEBUG] Running CMD: yes "" | env KCONFIG_CONFIG=/home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/config conf /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/configs/Kconfig
+2026-12-08 21:15:53,437 - [DEBUG] *
 * PetaLinux System Configuration
 *
 ZYNQ Configuration (SYSTEM_ZYNQ) [Y/?] y
@@ -265,11 +265,11 @@ Enable Buildtools Extended (YOCTO_BUILDTOOLS_EXTENDED) [N/y/?]
 *
 user layer 0 (USER_LAYER_0) [] 
 #
-# configuration written to /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/config
+# configuration written to /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/config
 #
-2026-12-07 16:34:55,925 - [INFO] Silentconfig rootfs
-2026-12-07 16:34:55,926 - [DEBUG] Running CMD: yes "" | env KCONFIG_CONFIG=/home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/rootfs_config conf /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/rootfsconfigs/Kconfig
-2026-12-07 16:34:55,936 - [DEBUG] *
+2026-12-08 21:15:53,465 - [INFO] Silentconfig rootfs
+2026-12-08 21:15:53,465 - [DEBUG] Running CMD: yes "" | env KCONFIG_CONFIG=/home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/rootfs_config conf /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/rootfsconfigs/Kconfig
+2026-12-08 21:15:53,474 - [DEBUG] *
 * Configuration
 *
 *
@@ -3537,6 +3537,7 @@ Init-manager
 choice[1-2]: *
 * user packages 
 *
+dma-proxy (dma-proxy) [Y/n/?] 
 gpio-demo (gpio-demo) [N/y/?] 
 peekpoke (peekpoke) [N/y/?] 
 *
@@ -3547,9 +3548,9 @@ Create new Groups (CREATE_NEW_GROUPS) [aie;]
 Add Users to Groups (ADD_USERS_TO_GROUPS) [petalinux:audio,video,aie,input;] 
 Add Users to Sudo users (ADD_USERS_TO_SUDOERS) [petalinux] 
 #
-# configuration written to /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/rootfs_config
+# configuration written to /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/rootfs_config
 #
-2026-12-07 16:34:55,941 - [INFO] Generating configuration files
-2026-12-07 16:34:55,941 - [DEBUG] No multilibs enabled.
-2026-12-07 16:34:55,941 - [DEBUG] No multilibs enabled.
-2026-12-07 16:34:55,950 - [DEBUG] Shutting down bitbake
+2026-12-08 21:15:53,479 - [INFO] Generating configuration files
+2026-12-08 21:15:53,480 - [DEBUG] No multilibs enabled.
+2026-12-08 21:15:53,480 - [DEBUG] No multilibs enabled.
+2026-12-08 21:15:53,488 - [DEBUG] Shutting down bitbake
