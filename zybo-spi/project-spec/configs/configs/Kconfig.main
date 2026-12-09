@@ -33,28 +33,28 @@ config SUBSYSTEM_ENDIAN_LITTLE
 
 if SUBSYSTEM_SDT_FLOW
 
-source /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/configs/Kconfig.bootcompselection
+source /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/configs/Kconfig.bootcompselection
 
 endif
 
 if SUBSYSTEM_DISTRO_PETALINUX
 
-source /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/configs/Kconfig.linuxcompselection
+source /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/configs/Kconfig.linuxcompselection
 
-source /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/configs/Kconfig.autoconfigsettings
+source /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/configs/Kconfig.autoconfigsettings
 
 endif
 
-source /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/configs/Kconfig.syshw
+source /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/configs/Kconfig.syshw
 
-source /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/configs/Kconfig.dtgsettings
+source /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/configs/Kconfig.dtgsettings
 
-source /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/configs/Kconfig.bootcompconfigurations
+source /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/configs/Kconfig.bootcompconfigurations
 
 if SUBSYSTEM_DISTRO_PETALINUX
 
-source /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/configs/Kconfig.imagepkgconfigurations
+source /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/configs/Kconfig.imagepkgconfigurations
 
 endif
 
-source /home/alexolaru131/petalinux-projects/zybo-spi/project-spec/configs/configs/Kconfig.yoctobuildsettings
+source /home/alexolaru131/Parallel-Processors/zybo-spi/project-spec/configs/configs/Kconfig.yoctobuildsettings
